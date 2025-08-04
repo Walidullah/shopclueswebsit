@@ -1,0 +1,36 @@
+.navbar-brand span {
+  font-weight: bold;
+  font-size: 24px;
+}
+.navbar-brand img {
+  height: 24px;
+  margin-right: 5px;
+}
+.category-bar {
+  background-color: #f8f9fa;
+  font-size: 14px;
+}
+.category-bar a {
+  margin-right: 15px;
+  color: #000;
+  text-decoration: none;
+}
+.category-bar a:hover {
+  text-decoration: underline;
+}
+.search-box {
+  max-width: 500px;
+  width: 100%;
+}
+.icon-links i {
+  font-size: 18px;
+  margin-left: 15px;
+  cursor: pointer;
+}
+.firstsection {
+  background-color: rgb(172, 124, 124);
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  text-align: center;
+}
